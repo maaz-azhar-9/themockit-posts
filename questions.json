@@ -542,5 +542,21 @@
     ],
     "answer": 2,
     "explanation": "225! All four are perfect squares, but 13², 17² and 19² are squares of PRIME numbers. 225 = 15², and 15 is not prime."
+  },
+  {
+    "day": 35,
+    "category": "GK",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "General Knowledge",
+    "question": "Everyone knows Sydney and its Opera House. But which city is the CAPITAL of Australia?",
+    "options": [
+      "Sydney",
+      "Melbourne",
+      "Perth",
+      "Canberra"
+    ],
+    "answer": 3,
+    "explanation": "Canberra, not Sydney! It was purpose-built as a compromise between rivals Sydney and Melbourne, and Parliament has met there since 1927."
   }
 ]
