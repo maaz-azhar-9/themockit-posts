@@ -558,5 +558,21 @@
     ],
     "answer": 3,
     "explanation": "Canberra, not Sydney! It was purpose-built as a compromise between rivals Sydney and Melbourne, and Parliament has met there since 1927."
+  },
+  {
+    "day": 36,
+    "category": "Current Affairs",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "Current Affairs",
+    "question": "IFFI 2026 in Goa just wrapped up. Who won the BEST ACTOR award there this year?",
+    "options": [
+      "Shah Rukh Khan",
+      "Rishab Shetty",
+      "Vicky Kaushal",
+      "Allu Arjun"
+    ],
+    "answer": 1,
+    "explanation": "Rishab Shetty! He won Best Actor at the 57th IFFI, Goa, for 'Kantara: A Legend - Chapter 1' (as of November 2026)."
   }
 ]
