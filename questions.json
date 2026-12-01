@@ -574,5 +574,21 @@
     ],
     "answer": 1,
     "explanation": "Rishab Shetty! He won Best Actor at the 57th IFFI, Goa, for 'Kantara: A Legend - Chapter 1' (as of November 2026)."
+  },
+  {
+    "day": 37,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "hook": "Most people rush this one",
+    "prompt": "Ranking Reasoning",
+    "question": "In a queue, Riya is 7th from the front and 12th from the back. How many people are in the queue?",
+    "options": [
+      "19",
+      "20",
+      "18",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "18! 7 + 12 = 19 counts Riya twice, so subtract 1: 7 + 12 - 1 = 18 people."
   }
 ]
