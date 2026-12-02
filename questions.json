@@ -590,5 +590,21 @@
     ],
     "answer": 2,
     "explanation": "18! 7 + 12 = 19 counts Riya twice, so subtract 1: 7 + 12 - 1 = 18 people."
+  },
+  {
+    "day": 38,
+    "category": "GK",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "General Knowledge",
+    "question": "We breathe it to stay alive, but which gas makes up MOST of the air around us?",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Argon"
+    ],
+    "answer": 0,
+    "explanation": "Nitrogen, not oxygen! Air is about 78% nitrogen and only about 21% oxygen, with argon and CO2 making up most of the rest."
   }
 ]
