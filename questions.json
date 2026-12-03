@@ -606,5 +606,21 @@
     ],
     "answer": 0,
     "explanation": "Nitrogen, not oxygen! Air is about 78% nitrogen and only about 21% oxygen, with argon and CO2 making up most of the rest."
+  },
+  {
+    "day": 39,
+    "category": "Maths",
+    "difficulty": "Very Hard",
+    "hook": "Only 1 in 50 gets this right",
+    "prompt": "Quick Maths",
+    "question": "A car drives 3 equal stretches of a road at 20, 30 and 60 km/h. What is its AVERAGE speed for the whole trip?",
+    "options": [
+      "36.7 km/h",
+      "40 km/h",
+      "33.3 km/h",
+      "30 km/h"
+    ],
+    "answer": 3,
+    "explanation": "30 km/h, not 36.7! It spends more time on the slow stretches. Take 60 km each: 3 + 2 + 1 = 6 hours for 180 km, so 180 / 6 = 30 km/h."
   }
 ]
