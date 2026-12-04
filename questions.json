@@ -622,5 +622,21 @@
     ],
     "answer": 3,
     "explanation": "30 km/h, not 36.7! It spends more time on the slow stretches. Take 60 km each: 3 + 2 + 1 = 6 hours for 180 km, so 180 / 6 = 30 km/h."
+  },
+  {
+    "day": 40,
+    "category": "Current Affairs",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "Current Affairs",
+    "question": "Miss Universe 2026 was crowned on 25 Nov. Which country / territory did the winner represent?",
+    "options": [
+      "Mexico",
+      "Philippines",
+      "Puerto Rico",
+      "India"
+    ],
+    "answer": 2,
+    "explanation": "Puerto Rico! Jennifer Barreto won Miss Universe 2026 - also the first married woman and mother to take the crown (as of December 2026)."
   }
 ]
