@@ -654,5 +654,21 @@
     ],
     "answer": 3,
     "explanation": "F! Going backwards, the gaps grow by one each time: -2, -3, -4, -5, so next is -6. L minus 6 = F (not G)."
+  },
+  {
+    "day": 42,
+    "category": "GK",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "General Knowledge",
+    "question": "Which country in the world has the MOST islands?",
+    "options": [
+      "Indonesia",
+      "Sweden",
+      "Philippines",
+      "Japan"
+    ],
+    "answer": 1,
+    "explanation": "Sweden, not Indonesia! Sweden has about 2.67 lakh islands (most tiny and uninhabited), while Indonesia has around 17,000."
   }
 ]
