@@ -670,5 +670,21 @@
     ],
     "answer": 1,
     "explanation": "Sweden, not Indonesia! Sweden has about 2.67 lakh islands (most tiny and uninhabited), while Indonesia has around 17,000."
+  },
+  {
+    "day": 43,
+    "category": "Current Affairs",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "Current Affairs",
+    "question": "On 28 Nov, India's women's hockey team beat China to win the Asian Champions Trophy. This was India's ___ title in it?",
+    "options": [
+      "4th",
+      "3rd (hat-trick)",
+      "1st",
+      "2nd"
+    ],
+    "answer": 0,
+    "explanation": "4th, a record! India beat China 3-1 in Bhopal. It was a hat-trick of back-to-back wins, but India also won in 2016, so 4 titles in all (as of December 2026)."
   }
 ]
