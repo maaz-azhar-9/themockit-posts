@@ -686,5 +686,21 @@
     ],
     "answer": 0,
     "explanation": "4th, a record! India beat China 3-1 in Bhopal. It was a hat-trick of back-to-back wins, but India also won in 2016, so 4 titles in all (as of December 2026)."
+  },
+  {
+    "day": 44,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "Number Puzzle",
+    "question": "You write every number from 1 to 100. How many times do you write the digit 9?",
+    "options": [
+      "10",
+      "11",
+      "20",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "20, not 10! 9 appears 10 times in the units place (9, 19 ... 99) and 10 more times in the tens place (90 to 99). 99 counts twice."
   }
 ]
