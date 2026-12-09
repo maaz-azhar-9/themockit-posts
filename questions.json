@@ -702,5 +702,21 @@
     ],
     "answer": 2,
     "explanation": "20, not 10! 9 appears 10 times in the units place (9, 19 ... 99) and 10 more times in the tens place (90 to 99). 99 counts twice."
+  },
+  {
+    "day": 45,
+    "category": "GK",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "General Knowledge",
+    "question": "Which country in the world has the MOST time zones?",
+    "options": [
+      "Russia",
+      "USA",
+      "China",
+      "France"
+    ],
+    "answer": 3,
+    "explanation": "France, not Russia! Thanks to overseas territories like French Polynesia, Réunion and Guiana, France has 12 time zones (13 in some months). Russia and the USA have 11 each."
   }
 ]
