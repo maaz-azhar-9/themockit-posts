@@ -718,5 +718,21 @@
     ],
     "answer": 3,
     "explanation": "France, not Russia! Thanks to overseas territories like French Polynesia, Réunion and Guiana, France has 12 time zones (13 in some months). Russia and the USA have 11 each."
+  },
+  {
+    "day": 46,
+    "category": "Maths",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "Quick Maths",
+    "question": "A pen and a notebook cost ₹110 in total. The notebook costs ₹100 more than the pen. How much does the pen cost?",
+    "options": [
+      "₹10",
+      "₹1",
+      "₹5",
+      "₹50"
+    ],
+    "answer": 2,
+    "explanation": "₹5, not ₹10! If the pen were ₹10, the notebook would be ₹110 and the total ₹120. Pen ₹5 + notebook ₹105 = ₹110."
   }
 ]
