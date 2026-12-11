@@ -734,5 +734,21 @@
     ],
     "answer": 2,
     "explanation": "₹5, not ₹10! If the pen were ₹10, the notebook would be ₹110 and the total ₹120. Pen ₹5 + notebook ₹105 = ₹110."
+  },
+  {
+    "day": 47,
+    "category": "Current Affairs",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "Current Affairs",
+    "question": "On 17 Nov, India beat Pakistan 2-1 to win a record 10th SAFF Championship (football). In which city was the final played?",
+    "options": [
+      "Kathmandu",
+      "Dhaka",
+      "New Delhi",
+      "Colombo"
+    ],
+    "answer": 1,
+    "explanation": "Dhaka, not New Delhi! India won the final at the National Stadium in Dhaka, Bangladesh - their 10th SAFF title and 3rd in a row (as of Nov 2026)."
   }
 ]
