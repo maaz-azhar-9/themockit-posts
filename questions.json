@@ -750,5 +750,21 @@
     ],
     "answer": 1,
     "explanation": "Dhaka, not New Delhi! India won the final at the National Stadium in Dhaka, Bangladesh - their 10th SAFF title and 3rd in a row (as of Nov 2026)."
+  },
+  {
+    "day": 48,
+    "category": "Reasoning",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "Logic Puzzle",
+    "question": "A wall clock takes 6 seconds to strike 4 o'clock (4 chimes). How many seconds will it take to strike 10 o'clock?",
+    "options": [
+      "18 sec",
+      "15 sec",
+      "20 sec",
+      "16 sec"
+    ],
+    "answer": 0,
+    "explanation": "18 sec, not 15! The time is in the GAPS between chimes: 4 chimes = 3 gaps, so 2 sec each. 10 chimes = 9 gaps = 18 sec."
   }
 ]
