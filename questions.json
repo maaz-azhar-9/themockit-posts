@@ -766,5 +766,21 @@
     ],
     "answer": 0,
     "explanation": "18 sec, not 15! The time is in the GAPS between chimes: 4 chimes = 3 gaps, so 2 sec each. 10 chimes = 9 gaps = 18 sec."
+  },
+  {
+    "day": 49,
+    "category": "GK",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "General Knowledge",
+    "question": "Which planet in our Solar System has the MOST moons?",
+    "options": [
+      "Jupiter",
+      "Uranus",
+      "Neptune",
+      "Saturn"
+    ],
+    "answer": 3,
+    "explanation": "Saturn, not Jupiter! After 128 new moons were confirmed in 2025, Saturn has 274 known moons - more than all other planets combined. Jupiter has about 95."
   }
 ]
