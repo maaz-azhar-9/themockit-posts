@@ -782,5 +782,21 @@
     ],
     "answer": 3,
     "explanation": "Saturn, not Jupiter! After 128 new moons were confirmed in 2025, Saturn has 274 known moons - more than all other planets combined. Jupiter has about 95."
+  },
+  {
+    "day": 50,
+    "category": "Current Affairs",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "Current Affairs",
+    "question": "On 10 Dec, a new World Chess Champion was crowned in Geneva after a 7.5-5.5 match win. Who is it?",
+    "options": [
+      "D. Gukesh",
+      "Magnus Carlsen",
+      "J. Sindarov",
+      "Praggnanandhaa"
+    ],
+    "answer": 2,
+    "explanation": "Sindarov, not Gukesh! The 21-year-old from Uzbekistan beat defending champ D. Gukesh 7.5-5.5 in Geneva (as of Dec 2026)."
   }
 ]
