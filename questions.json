@@ -798,5 +798,21 @@
     ],
     "answer": 2,
     "explanation": "Sindarov, not Gukesh! The 21-year-old from Uzbekistan beat defending champ D. Gukesh 7.5-5.5 in Geneva (as of Dec 2026)."
+  },
+  {
+    "day": 51,
+    "category": "Reasoning",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "Calendar Reasoning",
+    "question": "Today, 15 Dec 2026, is a Tuesday. What day of the week was it on 15 Dec 2024?",
+    "options": [
+      "Saturday",
+      "Sunday",
+      "Monday",
+      "Thursday"
+    ],
+    "answer": 1,
+    "explanation": "Sunday, not Saturday! 2024's leap day (29 Feb) came BEFORE 15 Dec, so it doesn't count. 365 + 365 days = 2 odd days back: Tuesday to Sunday."
   }
 ]
