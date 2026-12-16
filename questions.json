@@ -814,5 +814,21 @@
     ],
     "answer": 1,
     "explanation": "Sunday, not Saturday! 2024's leap day (29 Feb) came BEFORE 15 Dec, so it doesn't count. 365 + 365 days = 2 odd days back: Tuesday to Sunday."
+  },
+  {
+    "day": 52,
+    "category": "GK",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "General Knowledge",
+    "question": "A polar bear looks pure white in the snow. But what colour is its SKIN under the fur?",
+    "options": [
+      "White",
+      "Pink",
+      "Grey",
+      "Black"
+    ],
+    "answer": 3,
+    "explanation": "Black, not white! Its black skin soaks up the sun's heat. Even the fur isn't really white: each hair is clear and hollow and just reflects light."
   }
 ]
