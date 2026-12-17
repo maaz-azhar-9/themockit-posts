@@ -830,5 +830,21 @@
     ],
     "answer": 3,
     "explanation": "Black, not white! Its black skin soaks up the sun's heat. Even the fur isn't really white: each hair is clear and hollow and just reflects light."
+  },
+  {
+    "day": 53,
+    "category": "Maths",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "Quick Maths",
+    "question": "A shirt's price went UP by 50%, then DOWN by 50%. It now costs ₹600. What was the original price?",
+    "options": [
+      "₹600",
+      "₹900",
+      "₹800",
+      "₹750"
+    ],
+    "answer": 2,
+    "explanation": "₹800, not ₹600! +50% makes it ₹1200, then -50% (of 1200) brings it to ₹600. Up then down by the same % always leaves you lower."
   }
 ]
