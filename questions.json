@@ -846,5 +846,21 @@
     ],
     "answer": 2,
     "explanation": "₹800, not ₹600! +50% makes it ₹1200, then -50% (of 1200) brings it to ₹600. Up then down by the same % always leaves you lower."
+  },
+  {
+    "day": 54,
+    "category": "Current Affairs",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "Current Affairs",
+    "question": "On 16 Dec in Goa, the IPL 2027 auction smashed the all-time record with a ₹28 crore buy. Who was the player?",
+    "options": [
+      "M. Pathirana",
+      "Rishabh Pant",
+      "Ben Stokes",
+      "Sonny Baker"
+    ],
+    "answer": 0,
+    "explanation": "Pathirana, not Pant! Mumbai Indians bought the Sri Lankan pacer for ₹28 crore, beating Pant's ₹27 crore record from 2025 (as of Dec 2026)."
   }
 ]
