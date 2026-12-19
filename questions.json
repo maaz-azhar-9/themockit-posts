@@ -862,5 +862,21 @@
     ],
     "answer": 0,
     "explanation": "Pathirana, not Pant! Mumbai Indians bought the Sri Lankan pacer for ₹28 crore, beating Pant's ₹27 crore record from 2025 (as of Dec 2026)."
+  },
+  {
+    "day": 55,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "Find the next number in the series",
+    "question": "3,  4,  8,  17,  33,  ?",
+    "options": [
+      "66",
+      "58",
+      "65",
+      "67"
+    ],
+    "answer": 1,
+    "explanation": "58, not 65 or 66! It's not doubling: the gaps are perfect squares +1, +4, +9, +16, so next is +25. 33 + 25 = 58."
   }
 ]
