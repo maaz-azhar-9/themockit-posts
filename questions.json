@@ -878,5 +878,21 @@
     ],
     "answer": 1,
     "explanation": "58, not 65 or 66! It's not doubling: the gaps are perfect squares +1, +4, +9, +16, so next is +25. 33 + 25 = 58."
+  },
+  {
+    "day": 56,
+    "category": "GK",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "General Knowledge",
+    "question": "An octopus has 8 arms, 9 brains and blue blood. But how many HEARTS does it have?",
+    "options": [
+      "1 heart",
+      "8 hearts",
+      "3 hearts",
+      "2 hearts"
+    ],
+    "answer": 2,
+    "explanation": "3, not 1 or 8! Two hearts pump blood through the gills, and the third pumps it to the rest of the body."
   }
 ]
