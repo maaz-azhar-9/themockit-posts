@@ -894,5 +894,21 @@
     ],
     "answer": 2,
     "explanation": "3, not 1 or 8! Two hearts pump blood through the gills, and the third pumps it to the rest of the body."
+  },
+  {
+    "day": 57,
+    "category": "Current Affairs",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "Current Affairs",
+    "question": "On 16 Dec 2026, WHO certified a South Asian country as MALARIA-FREE. Which one?",
+    "options": [
+      "Sri Lanka",
+      "Maldives",
+      "Nepal",
+      "Bhutan"
+    ],
+    "answer": 3,
+    "explanation": "Bhutan, not Sri Lanka or Maldives! Those two were certified years ago (2016 & 2015). Bhutan joined them on 16 Dec 2026, with no local case since 2021 (as of Dec 2026)."
   }
 ]
