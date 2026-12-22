@@ -910,5 +910,21 @@
     ],
     "answer": 3,
     "explanation": "Bhutan, not Sri Lanka or Maldives! Those two were certified years ago (2016 & 2015). Bhutan joined them on 16 Dec 2026, with no local case since 2021 (as of Dec 2026)."
+  },
+  {
+    "day": 58,
+    "category": "Reasoning",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "Blood Relation",
+    "question": "A woman points to a girl in a photo: \"This girl's mother is the only daughter of my mother.\" Who is the girl?",
+    "options": [
+      "Her daughter",
+      "Herself",
+      "Her sister",
+      "Her niece"
+    ],
+    "answer": 0,
+    "explanation": "Her daughter! The only daughter of her mother is the woman herself, so the girl's mother is the woman. Not \"herself\" — that's the trap."
   }
 ]
