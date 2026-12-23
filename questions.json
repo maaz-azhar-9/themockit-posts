@@ -926,5 +926,21 @@
     ],
     "answer": 0,
     "explanation": "Her daughter! The only daughter of her mother is the woman herself, so the girl's mother is the woman. Not \"herself\" — that's the trap."
+  },
+  {
+    "day": 59,
+    "category": "GK",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "General Knowledge",
+    "question": "Every kid draws the Sun in yellow. But seen from SPACE, what colour is the Sun really?",
+    "options": [
+      "Yellow",
+      "White",
+      "Orange",
+      "Red"
+    ],
+    "answer": 1,
+    "explanation": "White, not yellow! The Sun gives off all colours of light, which mix to white. Earth's atmosphere scatters blue light, making it look yellow from the ground."
   }
 ]
