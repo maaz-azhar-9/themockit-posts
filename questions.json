@@ -942,5 +942,21 @@
     ],
     "answer": 1,
     "explanation": "White, not yellow! The Sun gives off all colours of light, which mix to white. Earth's atmosphere scatters blue light, making it look yellow from the ground."
+  },
+  {
+    "day": 60,
+    "category": "Maths",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "Quick Maths",
+    "question": "Riya drives 3 EQUAL stretches of a road at 10, 20 and 60 km/h. What is her average speed for the whole trip?",
+    "options": [
+      "30 km/h",
+      "20 km/h",
+      "25 km/h",
+      "18 km/h"
+    ],
+    "answer": 3,
+    "explanation": "18 km/h, not 30! She spends way longer on the slow stretch. Take each stretch as 60 km: 6 h + 3 h + 1 h = 10 h for 180 km, so 180 ÷ 10 = 18 km/h."
   }
 ]
