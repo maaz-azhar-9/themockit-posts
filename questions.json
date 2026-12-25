@@ -958,5 +958,21 @@
     ],
     "answer": 3,
     "explanation": "18 km/h, not 30! She spends way longer on the slow stretch. Take each stretch as 60 km: 6 h + 3 h + 1 h = 10 h for 180 km, so 180 ÷ 10 = 18 km/h."
+  },
+  {
+    "day": 61,
+    "category": "Current Affairs",
+    "difficulty": "Hard",
+    "hook": "Most people get this wrong",
+    "prompt": "Current Affairs",
+    "question": "The Khelo India Youth Games 2026 ended on 22 Dec in host state Telangana. Which state topped the medal table?",
+    "options": [
+      "Haryana",
+      "Maharashtra",
+      "Telangana",
+      "Karnataka"
+    ],
+    "answer": 1,
+    "explanation": "Maharashtra, not Haryana or host Telangana! It was Maharashtra's 4th KIYG title in a row (as of Dec 2026)."
   }
 ]
