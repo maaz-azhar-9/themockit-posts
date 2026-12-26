@@ -974,5 +974,21 @@
     ],
     "answer": 1,
     "explanation": "Maharashtra, not Haryana or host Telangana! It was Maharashtra's 4th KIYG title in a row (as of Dec 2026)."
+  },
+  {
+    "day": 62,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "Calendar Reasoning",
+    "question": "A normal (non-leap) year starts on MONDAY, 1 January. What day is 31 December of that same year?",
+    "options": [
+      "Tuesday",
+      "Sunday",
+      "Monday",
+      "Wednesday"
+    ],
+    "answer": 2,
+    "explanation": "Monday, not Tuesday! 31 Dec is 364 days after 1 Jan, and 364 = 52 full weeks. It's NEXT year's 1 Jan that moves to Tuesday."
   }
 ]
