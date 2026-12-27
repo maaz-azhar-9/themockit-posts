@@ -990,5 +990,21 @@
     ],
     "answer": 2,
     "explanation": "Monday, not Tuesday! 31 Dec is 364 days after 1 Jan, and 364 = 52 full weeks. It's NEXT year's 1 Jan that moves to Tuesday."
+  },
+  {
+    "day": 63,
+    "category": "GK",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "General Knowledge",
+    "question": "Averaged over time, which planet is CLOSEST to Earth?",
+    "options": [
+      "Mercury",
+      "Venus",
+      "Mars",
+      "Jupiter"
+    ],
+    "answer": 0,
+    "explanation": "Mercury, not Venus! Venus gets closer at times, but often sits far away on the other side of the Sun. Mercury's tiny orbit keeps it nearer to Earth on average."
   }
 ]
