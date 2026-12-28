@@ -1006,5 +1006,21 @@
     ],
     "answer": 0,
     "explanation": "Mercury, not Venus! Venus gets closer at times, but often sits far away on the other side of the Sun. Mercury's tiny orbit keeps it nearer to Earth on average."
+  },
+  {
+    "day": 64,
+    "category": "Current Affairs",
+    "difficulty": "Hard",
+    "hook": "90% will say the wrong name",
+    "prompt": "Current Affairs",
+    "question": "Who is the reigning World Chess Champion (classical) as of December 2026?",
+    "options": [
+      "D. Gukesh",
+      "Magnus Carlsen",
+      "Ding Liren",
+      "J. Sindarov"
+    ],
+    "answer": 3,
+    "explanation": "Javokhir Sindarov of Uzbekistan! At 21 he beat India's D. Gukesh 7.5-5.5 in Geneva on 10 Dec to become the 19th World Champion (as of December 2026)."
   }
 ]
