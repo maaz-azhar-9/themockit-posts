@@ -1022,5 +1022,21 @@
     ],
     "answer": 3,
     "explanation": "Javokhir Sindarov of Uzbekistan! At 21 he beat India's D. Gukesh 7.5-5.5 in Geneva on 10 Dec to become the 19th World Champion (as of December 2026)."
+  },
+  {
+    "day": 65,
+    "category": "Reasoning",
+    "difficulty": "Medium",
+    "hook": "Can you crack this in 10 sec?",
+    "prompt": "Coding-Decoding",
+    "question": "If MANGO is written as OYPEQ, how is APPLE written in that code?",
+    "options": [
+      "CRRNG",
+      "CNRJG",
+      "CNRNG",
+      "BOQKF"
+    ],
+    "answer": 1,
+    "explanation": "CNRJG, not CRRNG! The shift alternates +2, -2, +2, -2, +2 (M-O, A-Y, N-P, G-E, O-Q). So A-C, P-N, P-R, L-J, E-G."
   }
 ]
