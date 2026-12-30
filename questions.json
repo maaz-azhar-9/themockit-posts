@@ -1038,5 +1038,21 @@
     ],
     "answer": 1,
     "explanation": "CNRJG, not CRRNG! The shift alternates +2, -2, +2, -2, +2 (M-O, A-Y, N-P, G-E, O-Q). So A-C, P-N, P-R, L-J, E-G."
+  },
+  {
+    "day": 66,
+    "category": "GK",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "General Knowledge",
+    "question": "Forget the oxygen and silicon in rocks. Which METAL is the most abundant in the Earth's CRUST?",
+    "options": [
+      "Iron",
+      "Copper",
+      "Aluminium",
+      "Calcium"
+    ],
+    "answer": 2,
+    "explanation": "Aluminium, not iron! Aluminium makes up about 8.2% of the crust vs iron's 5.6%. Iron rules the Earth's core, but not the crust."
   }
 ]
