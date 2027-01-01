@@ -1070,5 +1070,21 @@
     ],
     "answer": 0,
     "explanation": "19, not 10 or 11! 9, 19, 29 ... 89 give 9 numbers, and 90 to 99 give 10 more (99 counted once). 9 + 10 = 19."
+  },
+  {
+    "day": 68,
+    "category": "Current Affairs",
+    "difficulty": "Medium",
+    "hook": "Can you get this in 10 sec?",
+    "prompt": "Current Affairs",
+    "question": "On 3 Dec, ISRO's NVS-03 satellite went live and restored India's own GPS-like navigation system. What is it called?",
+    "options": [
+      "Gaganyaan",
+      "GAGAN",
+      "NavIC",
+      "Bhuvan"
+    ],
+    "answer": 2,
+    "explanation": "NavIC, not GAGAN! NVS-03 restored NavIC to 4 working satellites. GAGAN only boosts GPS (as of Dec 2026)."
   }
 ]
