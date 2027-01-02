@@ -1086,5 +1086,21 @@
     ],
     "answer": 2,
     "explanation": "NavIC, not GAGAN! NVS-03 restored NavIC to 4 working satellites. GAGAN only boosts GPS (as of Dec 2026)."
+  },
+  {
+    "day": 69,
+    "category": "Reasoning",
+    "difficulty": "Very Hard",
+    "hook": "Only 2% get this right",
+    "prompt": "Find the next number in the series",
+    "question": "3,  5,  9,  12,  27,  19,  81,  ?",
+    "options": [
+      "243",
+      "162",
+      "24",
+      "26"
+    ],
+    "answer": 3,
+    "explanation": "26, not 243! Two series are mixed: 3, 9, 27, 81 (x3) and 5, 12, 19 (+7). The next term belongs to the +7 series: 19 + 7 = 26."
   }
 ]
